@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="vsim_test.vcxproj" Id="dc81f1b7-c507-4115-9a4a-aaf28f1f5dbd" />
+</Solution>
