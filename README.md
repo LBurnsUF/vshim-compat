@@ -4,7 +4,7 @@
 
 **vsim_wrap** is a small utility designed to fix a persistent compatibility issue between Intel/Altera Quartus and modern versions of the Questa simulation engine.
 
-In older Quartus projects, the software hardcodes a command-line flag called `-novopt` (No Optimization). **Modern Questa (2021+) will crash** if it encounters this flag. This shim intercepts the call, removes the flag, and redirects the request to the correct simulator.
+Quartus' Simulation Waveform Editor hardcodes a flag called `-novopt` (No Optimization). **Modern Questa (2021+) will crash** if it encounters this flag. This shim intercepts the call, removes the flag, and redirects the request to the correct simulator.
 
 ---
 
